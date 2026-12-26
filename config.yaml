@@ -14,7 +14,8 @@ outputs:
     - "HTML"
     - "RSS"
 
-Paginate: 3
+pagination:
+  pagerSize: 3
 enableRobotsTXT: true
 # disqusShortname: your-disqus-shortname
 # googleAnalytics: G-MEASUREMENT_ID
@@ -59,6 +60,7 @@ params:
   description: This is portfolio website for Prakash Sahu
   # staticPath: ""  # The path to serve the static files from
   favicon: "/fav.png"
+  customCSS: true
 
   # Whether to serve bootstrap css and js files from CDN or not. Can be set to true, "css" or "js" to choose between
   # serving both, only the css, or only the js files through the CDN. Any other value will make so that CDN is not used.
@@ -193,69 +195,63 @@ params:
     enable: true
     # title: "Custom Name"
     items:
-      - job: "Site Reliability Engineer 1"
-        company: "Workspan"
+      - company: "Workspan"
         companyUrl: "https://www.workspan.com/"
-        date: "Oct 2023 - Present"
-        featuredLink:
-          enable: true
-          url: "https://www.linkedin.com/in/prakash4844/"
-        info:
-          enable: true
-          content: Started as Associate Site Reliability Engineer at Workspan. Now working as Site Reliability Engineer 1.
-        content: |
-          As a Site Reliability Engineer 1, my role focuses on maintaining highly available, scalable, and resilient production systems. I work at the intersection of development and operations, applying software engineering principles to infrastructure challenges. My goal is to reduce toil, automate repetitive tasks, and ensure smooth, reliable service delivery.
-          - Ensuring the reliability, availability, and performance of production systems.
-          - Proactively monitoring, alerting, and automating responses to system issues.
-          - Bridging the gap between development and operations by taking ownership of system health.
-          - Handling incident response, root cause analysis, and postmortems.
-          - Applying software engineering practices to infrastructure and operations tasks.
-          - Enabling scalable and resilient systems through automation and observability.
+        jobs:
+          - name: "Site Reliability Engineer 1"
+            date: "Oct 2023 - Present"
+            info:
+              content: Started as Associate Site Reliability Engineer at Workspan. Now working as Site Reliability Engineer 1.
+            content: |
+              As a Site Reliability Engineer 1, my role focuses on maintaining highly available, scalable, and resilient production systems. I work at the intersection of development and operations, applying software engineering principles to infrastructure challenges. My goal is to reduce toil, automate repetitive tasks, and ensure smooth, reliable service delivery.
+              - Ensuring the reliability, availability, and performance of production systems.
+              - Proactively monitoring, alerting, and automating responses to system issues.
+              - Bridging the gap between development and operations by taking ownership of system health.
+              - Handling incident response, root cause analysis, and postmortems.
+              - Applying software engineering practices to infrastructure and operations tasks.
+              - Enabling scalable and resilient systems through automation and observability.
 
+              <i class="fab fa-linkedin"></i> [LinkedIn profile](https://www.linkedin.com/in/prakash4844/)
 
-      - job: "Microsoft Future Ready Internship"
-        company: "Microsoft"
+      - company: "Microsoft"
         companyUrl: "https://www.microsoft.com/en-in"
-        date: "jul 2023 - Sep 2023"
-        featuredLink:
-          enable: true
-          url: "https://www.linkedin.com/in/prakash4844/"
-        info:
-          enable: true
-          content: Future Ready Talent, a virtual internship that teaches you today's most in-demand digital skills and connects you to future employment opportunities. 
-        content: |
-          MS Future Ready Internship offers cutting-edge opportunities for students to gain hands-on experience in emerging technologies, fostering innovation and preparing them for future careers.
-          - MS Future Ready Internship: Gain practical experience in cutting-edge technologies, preparing you for future career success.
-          - Collaborate with industry experts, work on real-world projects, and develop a strong professional network.
-          - Access exclusive resources, mentorship, and training opportunities to enhance your skills and accelerate your career growth.
+        jobs:
+          - name: "Microsoft Future Ready Internship"
+            date: "jul 2023 - Sep 2023"
+            info:
+              content: Future Ready Talent, a virtual internship that teaches you today's most in-demand digital skills and connects you to future employment opportunities.
+            content: |
+              MS Future Ready Internship offers cutting-edge opportunities for students to gain hands-on experience in emerging technologies, fostering innovation and preparing them for future careers.
+              - MS Future Ready Internship: Gain practical experience in cutting-edge technologies, preparing you for future career success.
+              - Collaborate with industry experts, work on real-world projects, and develop a strong professional network.
+              - Access exclusive resources, mentorship, and training opportunities to enhance your skills and accelerate your career growth.
 
+              <i class="fab fa-linkedin"></i> [LinkedIn profile](https://www.linkedin.com/in/prakash4844/)
 
-      - job: "Python Developer Internship"
-        company: "Code Clause"
+      - company: "Code Clause"
         companyUrl: "https://codeclause.com/"
-        date: "Apr 2023 - jun 2023"
-        featuredLink:
-          enable: true
-          url: "https://www.linkedin.com/in/prakash4844/"
-        info:
-          enable: true
-          content: Worked Python developer intern in Code Clause.
-        content: |
-          Python developer at [Code Clause](https://codeclause.com/) in pune, remotely. I am currently working on project that use various python modules such as tkinter, customtinkter, pyperclip, py to exe etc.
+        jobs:
+          - name: "Python Developer Internship"
+            date: "Apr 2023 - jun 2023"
+            info:
+              content: Worked Python developer intern in Code Clause.
+            content: |
+              Python developer at [Code Clause](https://codeclause.com/) in pune, remotely. I am currently working on project that use various python modules such as tkinter, customtinkter, pyperclip, py to exe etc.
 
-          - Created a Random Password generator with custom length and characters with modern GUI.
-          - working on Calcultor that uses event-listners with modern GUI.
+              - Created a Random Password generator with custom length and characters with modern GUI.
+              - working on Calcultor that uses event-listners with modern GUI.
 
+              <i class="fab fa-linkedin"></i> [LinkedIn profile](https://www.linkedin.com/in/prakash4844/)
 
-      - job: "Technical Content Writer internship"
-        company: "C-sharp Corner"
+      - company: "C-sharp Corner"
         companyUrl: "https://www.c-sharpcorner.com/"
-        date: "mar 2022 - apr 2022"
-        featuredLink:
-          enable: true
-          name: "View the profile"
-          url: "https://www.c-sharpcorner.com/members/prakash-kumar90"
-        content: "Worked as a Technical Content Writer intern at [C# Corner.](https://www.c-sharpcorner.com/) in Ghaziabad, UP. I wrote on technologies like Visual Studio/code, Graphic Programming and BGI."
+        jobs:
+          - name: "Technical Content Writer internship"
+            date: "mar 2022 - apr 2022"
+            content: |
+              Worked as a Technical Content Writer intern at [C# Corner.](https://www.c-sharpcorner.com/) in Ghaziabad, UP. I wrote on technologies like Visual Studio/code, Graphic Programming and BGI.
+
+              [C-sharp Corner profile](https://www.c-sharpcorner.com/members/prakash-kumar90)
 
       #
       # - job: "Junior Software Developer"
@@ -289,7 +285,7 @@ params:
       - title: "Bachelor of Computer Applications"
         school:
           name: "Chaudhary Charan Singh University (formerly, Meerut University), meerut"
-          url: "https://www.ccsuniversity.ac.in/ccsum/"
+          url: "https://www.ccsuniversity.ac.in/"
         date: "2020 - 2023"
         GPA: "3.9 out of 5.0"
         content: |-
@@ -506,7 +502,6 @@ params:
         image: images/projects/Sona_logo_no_bg.png
         featured:
           name: See Project
-          link: mailto:prakashsahu0518@gmail.com
           link: https://github.com/Prakash4844/Sona
         badges:
           - "GO"
@@ -528,7 +523,6 @@ params:
         image: images/projects/tit_logo_nobg.png
         featured:
           name: See Project
-          link: mailto:prakashsahu0518@gmail.com
           link: https://github.com/Prakash4844/tit
         badges:
           - "Python"
@@ -803,7 +797,6 @@ params:
     socialNetworks:
       github: https://github.com/Prakash4844
       linkedin: https://www.linkedin.com/in/prakash4844/
-      twitter: https://twitter.com/Prakash53574940
       # instagram: https://instagram.com
       # facebook: https://facebook.com
 

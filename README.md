@@ -36,7 +36,7 @@ To run this portfolio locally, follow these steps:
 
 3. **Install Hugo**:
     - Follow the [Hugo installation guide](https://gohugo.io/getting-started/installing/) to install Hugo on your system.
-    - This project uses Hugo version 0.110.0, so ensure you have that version insatalled.
+    - This project uses Hugo version 0.143.0, so ensure you have that version insatalled.
     - You can check your Hugo version by running:
     ```bash
     $ hugo version
