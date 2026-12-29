@@ -124,7 +124,7 @@ params:
     title: "Prakash."
     subtitle: "A Site Reliability Engineer."
     content: |-
-      As a Site Reliability Engineer with 2 years of hands-on experience, I bridge the gap between development and operations to drive scalable, reliable, and automated infrastructure. I specialize in implementing modern DevOps practices, CI/CD pipelines, monitoring solutions, and infrastructure as code to ensure system reliability, performance, and rapid delivery. My focus is on optimizing workflows, minimizing downtime, and enabling teams to ship with confidence.
+      Site Reliability Engineer focused on cloud infrastructure, automation, and observability. I build reliable systems and CI/CD workflows that help teams deliver safely and reduce operational toil.
     image: https://i.imgur.com/6ZGl7Tl.jpg
     bottomImage:
       enable: true
@@ -151,11 +151,7 @@ params:
     title: "About Me"
     image: "/images/me.png"
     content: |-
-      I’m a Site Reliability Engineer with 2 years of experience in building scalable, reliable, and efficient systems. With a background in software development and a strong grasp of computer science fundamentals, I focus on improving system uptime, performance, and deployment velocity.
-
-      My work involves writing code to automate operations, building observability into systems, managing infrastructure through IaC, and maintaining robust CI/CD pipelines. I also contribute to educating others in GNU/Linux and reliability engineering principles, promoting a culture of operational excellence.
-
-      I'm driven by the challenge of balancing innovation and stability, ensuring systems are not just functional, but resilient and future-ready.
+      I’m a Site Reliability Engineer with 3+ years of experience and a background in software development. I work across infrastructure as code, CI/CD, monitoring, and automation to improve reliability and delivery. I also enjoy teaching Linux and sharing practical reliability engineering lessons.
     skills:
       enable: true
       title: "Here are a few technologies I've been working with recently:"
@@ -317,6 +313,8 @@ params:
   # Achievements
   achievements:
     enable: true
+    displayMode: separate
+    homePreviewCount: 3
     title: "Certifications and Badges"
     items:
       - title: DevOps, Cloud, and Agile Foundations Specialization
@@ -469,6 +467,8 @@ params:
   # projects
   projects:
     enable: true
+    displayMode: separate
+    homePreviewCount: 3
     # title: "Custom Name"
     items:
       - title: Let's Learn Linux

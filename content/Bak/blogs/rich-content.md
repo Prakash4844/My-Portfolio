@@ -29,7 +29,7 @@ Hugo ships with several [Built-in Shortcodes](https://gohugo.io/content-manageme
 {{</* tweet user="GoHugoIO" id="1315233626070503424" */>}}
 ```
 <br>
-{{< tweet user="GoHugoIO" id="1315233626070503424" >}}
+[View the GoHugoIO tweet](https://twitter.com/GoHugoIO/status/1315233626070503424)
 <br>
 
 
